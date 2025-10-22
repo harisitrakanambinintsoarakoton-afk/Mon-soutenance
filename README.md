@@ -1,2 +1,5 @@
-# Mon-soutenance
-voici mon projet de soutenance de 2025 en licence
+# Firebase Studio
+
+This is a NextJS starter in Firebase Studio.
+
+To get started, take a look at src/app/page.tsx.
